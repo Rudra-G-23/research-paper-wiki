@@ -1,0 +1,11 @@
+[project]
+name = "research-paper-wiki"
+version = "0.1.0"
+description = "All my research paper notes"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mkdocs>=1.6.1",
+    "mkdocs-git-revision-date-localized-plugin>=1.5.0",
+    "mkdocs-material>=9.7.1",
+]
